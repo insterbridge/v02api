@@ -1,0 +1,22 @@
+{
+  "name": "v02api",
+  "module": "src/server.js",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "bun run src/server.js",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "diff-match-patch": "^1.0.5",
+    "jsondiffpatch": "^0.7.7"
+  }
+}

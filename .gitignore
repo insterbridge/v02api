@@ -1,0 +1,55 @@
+# dependencies (bun install)
+node_modules
+
+# output
+out
+dist
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+*.log
+*.log.*
+report.*.json
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# browser sessions and cookie exports (never commit credentials)
+cookies/
+cookie-exports/
+*[Cc]ookies*.txt
+*[Cc]ookies*.json
+*[Cc]ookies*.sqlite
+*[Cc]ookies*.sqlite-*
+*[Cc]ookies*.db
+*cookie-export*.txt
+*cookie-export*.json
+
+# local traffic captures and raw response dumps
+captures/
+dumps/
+*.har
+*.pcap
+*.pcapng
+*.dump
+*.rows.jsonl
+v0-rows*.jsonl
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# IntelliJ based IDEs
+.idea
+
+# Finder (MacOS) folder config
+.DS_Store
+.models-cache.json
